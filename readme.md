@@ -1,29 +1,22 @@
-> Sumber Google
+> Sumber [CODEPOLITAN](https://www.codepolitan.com/blog/teknologi-terkini-bagi-developer-java-full-stack-h5wv99/)
 
-# PROGRAMMER
+# **Teknologi Terkini bagi Developer Java Full-Stack**
+![Gambar 1](images1.webp)
 
-*Programmer* adalah profesional teknologi yang menulis, menguji, dan memelihara kode program menggunakan **bahasa pemrograman** untuk membangun perangkat lunak, aplikasi, atau sistem. Anda dapat membaca kumpulan tulisan pemrograman terbaru di [**Kumpulan Artikel Terbaru pemrograman - Kompasiana**](https://www.kompasiana.com/tag/pemrograman).
+Di era perkembangan teknologi yang begitu pesat seperti sekarang, peran seorang Java Developer tidak lagi sekadar membuat aplikasi monolitik sederhana. Kini, kebutuhan pasar menuntut kita untuk mampu membangun *software* yang bersifat scalable, resilient, serta siap menghadapi perubahan cepat. Berbekal pengetahuan *full-stack*, seorang developer Java tidak hanya menguasai aspek backend tetapi juga memahami frontend hingga proses deployment yang lebih modern.
+
+Artikel ini akan membantu Anda memahami teknologi Java *full-stack* yang relevan dengan industri saat ini. Kita akan membahas mulai dari runtime environment, framework backend modern, database, frontend tools, hingga cloud platform untuk deployment. Simak pembahasannya berikut ini.
 ***
-## Tugas Utama Programmer
-1. Analisis & Perancangan
-2. Penulisan Kode
-3. *Debugging & Testing*
-4. Pemeliharaan
----
-## Skill Dasar yang Perlu Dikuasai
-- Logika & Algoritma
-- Bahasa Pemrograman & OOP
-- *Version Control & Tools*
-- Membaca Kode & Bahasa Inggris
-***
-### Code
-```php
-<?php echo "hello" ?>
-```
+1. Mengadopsi versi java terbaru sebelum mulai merancang sebuah aplikasi, pastikan menggunakan versi Java terbaru yang saat ini umum dipakai di industri, seperti Java 17 (LTS) atau Java 21. Versi ini menawarkan peningkatan kinerja, fitur bahasa yang lebih maju, serta dukungan jangka panjang (LTS) sehingga lebih aman digunakan dalam skala produksi.
+**Apa yang menarik dari Java 17 atau Java 21 ?**
+    - Record untuk penulisan kelas immutable yang lebih sederhana.
+    - Sealed classes untuk membatasi siapa saja yang bisa mewarisi sebuah kelas.
+    - Peningkatan Garbage Collector (GC) sehingga performa runtime jadi lebih efisien.
+
+2. Frontend *modern* untuk aplikasi java
+walaupun Java bisa digunakan di bagian frontend menggunakan JavaFX atau Vaadin, industri saat ini cenderung menggunakan *framework JavaScript* yang terpisah. Beberapa yang populer:
+
+### Contoh Code
 ```js
 console.log("hello")
 ```
----
-### Gambar
-![Gambar 1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRemazaMMALzqbOJ-QENINljBppA7ZiS0Jryrp7DARUr-ysRVTxVjLzPEE&s=10)
-![Gambar 2](images1.jpg)
