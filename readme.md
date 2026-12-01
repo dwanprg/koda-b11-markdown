@@ -28,6 +28,5 @@ console.log("hello")
 |Pattern Matching switch & Record |	Belum final / terbatas	| Final / lebih lengkap
 |Sequenced Collections	| Belum ada	| Ada |
 |Kecocokan penggunaan	| Sistem eksisting stabil, batasan kompatibilitas	| Proyek baru, layanan tinggi konkurensi, migrasi modern |
-| |  | |
 
 
