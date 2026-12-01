@@ -20,3 +20,14 @@ walaupun Java bisa digunakan di bagian frontend menggunakan JavaFX atau Vaadin, 
 ```js
 console.log("hello")
 ```
+### Tabel Perbandigan
+| Aspek | Java 17 (LTS) | Java 21 |
+| --- | ----------- | --- |
+| Status rilis |	LTS (rilis 2021)	|LTS (rilis September 2023)|
+|Virtual Threads |	Tidak tersedia	|Tersedia (fitur utama) |
+|Pattern Matching switch & Record |	Belum final / terbatas	| Final / lebih lengkap
+|Sequenced Collections	| Belum ada	| Ada |
+|Kecocokan penggunaan	| Sistem eksisting stabil, batasan kompatibilitas	| Proyek baru, layanan tinggi konkurensi, migrasi modern |
+| |  | |
+
+
