@@ -27,4 +27,3 @@ console.log("hello")
 ### Gambar
 ![Gambar 1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRemazaMMALzqbOJ-QENINljBppA7ZiS0Jryrp7DARUr-ysRVTxVjLzPEE&s=10)
 ![Gambar 2](images1.jpg)
-![Gambar 3](Gambar/images2.jpg)
